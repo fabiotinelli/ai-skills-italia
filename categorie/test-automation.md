@@ -1,0 +1,46 @@
+# test-automation
+
+[Tutte le categorie](../README.md)
+
+- [agent-qa-authoring](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/agent-qa-authoring) · `critical`
+- [android-ui-journey-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-ui-journey-testing) · `critical`
+- [android_ui_verification](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android_ui_verification) · `safe`
+- [appium-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/appium-skill) · `critical`
+- [awt-e2e-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/awt-e2e-testing) · `critical`
+- [azure-microsoft-playwright-testing-ts](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/azure-microsoft-playwright-testing-ts) · `critical`
+- [bats-testing-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/bats-testing-patterns) · `critical`
+- [cucumber-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/cucumber-skill) · `critical`
+- [cypress-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/cypress-skill) · `critical`
+- [e2e](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/e2e) · `critical`
+- [e2e-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/e2e-testing) · `safe`
+- [e2e-testing-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/e2e-testing-patterns) · `safe`
+- [effect-smol-test-development](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/effect-smol-test-development) · `critical`
+- [electron-drive-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/electron-drive-skill) · `critical`
+- [frontend-lighthouse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/frontend-lighthouse) · `safe`
+- [ghost-qa](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ghost-qa) · `critical`
+- [godot-gdscript-headless-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/godot-gdscript-headless-testing) · `safe`
+- [hyperexecute-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/hyperexecute-skill) · `critical`
+- [jest-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/jest-skill) · `critical`
+- [junit-5-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/junit-5-skill) · `critical`
+- [k6-load-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/k6-load-testing) · `safe`
+- [lambdatest-agent-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/lambdatest-agent-skills) · `safe`
+- [newman-cicd-integration](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/newman-cicd-integration) · `critical`
+- [odoo-automated-tests](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/odoo-automated-tests) · `safe`
+- [playwright-java](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/playwright-java) · `critical`
+- [playwright-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/playwright-skill) · `critical`
+- [postman-newman-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/postman-newman-automation) · `critical`
+- [pytest-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/pytest-skill) · `critical`
+- [robot-framework-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/robot-framework-skill) · `critical`
+- [selenium-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/selenium-skill) · `critical`
+- [smartui-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/smartui-skill) · `critical`
+- [test-automator](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/test-automator) · `critical`
+- [test-framework-migration-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/test-framework-migration-skill) · `critical`
+- [testdriver-e2e-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/testdriver-e2e-testing) · `critical`
+- [testmu-embody](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/testmu-embody) · `critical`
+- [testng-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/testng-skill) · `critical`
+- [unit-testing-test-generate](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/unit-testing-test-generate) · `critical`
+- [vitest-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/vitest-skill) · `critical`
+- [webapp-testing](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/webapp-testing) · `critical`
+- [webdriverio-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/webdriverio-skill) · `critical`
+- [wjttc-builder](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/wjttc-builder) · `critical`
+- [wjttc-tester](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/wjttc-tester) · `critical`

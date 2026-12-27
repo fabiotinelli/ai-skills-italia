@@ -1,0 +1,46 @@
+# graphic-design
+
+[Tutte le categorie](../README.md)
+
+- [a2a](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/a2a) · `safe`
+- [ai-logo-maker](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ai-logo-maker) · `critical`
+- [algorithmic-art](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/algorithmic-art) · `critical`
+- [article-illustrations](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/article-illustrations) · `safe`
+- [brand-guidelines-anthropic](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/brand-guidelines-anthropic) · `none`
+- [brand-guidelines-community](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/brand-guidelines-community) · `none`
+- [brand-kit-print-collateral](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/brand-kit-print-collateral) · `safe`
+- [brand-templates](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/brand-templates) · `critical`
+- [canva-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/canva-automation) · `critical`
+- [canvas-design](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/canvas-design) · `critical`
+- [chartquery-mcp](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/chartquery-mcp) · `critical`
+- [design-how-make-font](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/design-how-make-font) · `critical`
+- [design-how-make-logo](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/design-how-make-logo) · `critical`
+- [diagram-generator](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/diagram-generator) · `safe`
+- [dollar-bill-texture-shader-figma](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/dollar-bill-texture-shader-figma) · `safe`
+- [draw](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/libreoffice/draw) · `safe`
+- [drawio-diagrams](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/drawio-diagrams) · `critical`
+- [fontsona-brand-fonts](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/fontsona-brand-fonts) · `critical`
+- [free-design-resources](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/free-design-resources) · `safe`
+- [iconsax-library](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/iconsax-library) · `safe`
+- [ikea-style-manual](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ikea-style-manual) · `safe`
+- [isometric-technical-svg](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/isometric-technical-svg) · `safe`
+- [logo-image-design](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/logo-image-design) · `safe`
+- [logo-to-stickers](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/logo-to-stickers) · `safe`
+- [mermaid-expert](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/mermaid-expert) · `critical`
+- [opentype-avar-segment-map-validation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-avar-segment-map-validation) · `safe`
+- [opentype-composite-glyph-reference-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-composite-glyph-reference-audit) · `safe`
+- [opentype-fvar-axis-instance-validation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-fvar-axis-instance-validation) · `safe`
+- [opentype-gvar-axis-coverage-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-gvar-axis-coverage-audit) · `safe`
+- [opentype-hmtx-metric-coverage-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-hmtx-metric-coverage-audit) · `safe`
+- [opentype-loca-glyph-offset-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-loca-glyph-offset-audit) · `safe`
+- [opentype-name-platform-record-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-name-platform-record-audit) · `safe`
+- [opentype-sfnt-table-checksum-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-sfnt-table-checksum-audit) · `safe`
+- [opentype-sfnt-table-directory-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-sfnt-table-directory-audit) · `safe`
+- [opentype-stat-axis-label-coverage](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/opentype-stat-axis-label-coverage) · `safe`
+- [post](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/post) · `safe`
+- [poster-design-studio](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/poster-design-studio) · `critical`
+- [qrx](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/qrx) · `critical`
+- [teardown](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/teardown) · `critical`
+- [textured-gradients](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/textured-gradients) · `none`
+- [wechat-cover-maker](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/wechat-cover-maker) · `critical`
+- [zhongcao-cover-maker](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/zhongcao-cover-maker) · `critical`

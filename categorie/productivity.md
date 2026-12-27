@@ -1,0 +1,41 @@
+# productivity
+
+[Tutte le categorie](../README.md)
+
+- [axiom](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/axiom) · `safe`
+- [box-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/box-automation) · `critical`
+- [cal-com-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/cal-com-automation) · `critical`
+- [calendly-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/calendly-automation) · `critical`
+- [claude-speed-reader](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/claude-speed-reader) · `safe`
+- [council](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/council) · `safe`
+- [court](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/court) · `critical`
+- [crossframe](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/crossframe) · `safe`
+- [crossframe-debate](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/crossframe-debate) · `safe`
+- [crossframe-suite](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/crossframe-suite) · `safe`
+- [decision-navigator](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/decision-navigator) · `safe`
+- [dropbox-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/dropbox-automation) · `critical`
+- [ejentum-reasoning-harness](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ejentum-reasoning-harness) · `critical`
+- [falsify](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/falsify) · `safe`
+- [file-organizer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/file-organizer) · `critical`
+- [google-calendar-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/google-calendar-automation) · `critical`
+- [google-drive-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/google-drive-automation) · `critical`
+- [grill-me](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/grill-me) · `safe`
+- [grill-with-docs](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/grill-with-docs) · `safe`
+- [grilling](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/grilling) · `safe`
+- [icalendar-recurrence-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/icalendar-recurrence-audit) · `safe`
+- [idea-darwin](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/idea-darwin) · `safe`
+- [idea-refine](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/idea-refine) · `critical`
+- [interview-style-doc-building](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/interview-style-doc-building) · `critical`
+- [luci](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/luci) · `critical`
+- [miro-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/miro-automation) · `critical`
+- [notification-reminder-hub](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/notification-reminder-hub) · `safe`
+- [one-drive-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/one-drive-automation) · `critical`
+- [outlook-calendar-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/outlook-calendar-automation) · `critical`
+- [ppl-personal-crm](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ppl-personal-crm) · `critical`
+- [setup-help](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/setup-help) · `safe`
+- [speed](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/speed) · `critical`
+- [taskade-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/taskade-automation) · `critical`
+- [team-calendar](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/team-calendar) · `safe`
+- [time-ledger](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/time-ledger) · `critical`
+- [todoist-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/todoist-automation) · `critical`
+- [unpaid-intern](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/unpaid-intern) · `critical`

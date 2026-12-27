@@ -1,0 +1,44 @@
+# security-operations
+
+[Tutte le categorie](../README.md)
+
+- [anti-reversing-techniques](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/anti-reversing-techniques) · `offensive`
+- [apk-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/apk-reverse) · `offensive`
+- [audit-logging](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/audit-logging) · `safe`
+- [aws-cloudtrail](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/aws-cloudtrail) · `safe`
+- [binary-analysis-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/binary-analysis-patterns) · `critical`
+- [binary-diff](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/binary-diff) · `safe`
+- [browser-extension-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/browser-extension-reverse) · `offensive`
+- [case-review](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/case-review) · `safe`
+- [defend-and-log](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/defend-and-log) · `safe`
+- [digital-forensics](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/digital-forensics) · `safe`
+- [dotnet-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/dotnet-reverse) · `offensive`
+- [dsl-vm-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/reverse-engineering/dsl-vm-reverse) · `critical`
+- [edr-bypass-re](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/edr-bypass-re) · `offensive`
+- [firmware-analyst](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/firmware-analyst) · `offensive`
+- [gcp-audit-logs](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/gcp-audit-logs) · `critical`
+- [ghidra-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ghidra-reverse) · `safe`
+- [go-rust-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/go-rust-reverse) · `safe`
+- [ida-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ida-reverse) · `critical`
+- [incident-response](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/incident-response) · `critical`
+- [js-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/js-reverse) · `offensive`
+- [macos-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/macos-reverse) · `safe`
+- [malware-analysis](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/malware-analysis) · `critical`
+- [malware-analyst](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/malware-analyst) · `critical`
+- [memory-forensics](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/memory-forensics) · `critical`
+- [mid-engagement-ir-detection](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/mid-engagement-ir-detection) · `offensive`
+- [mobile-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/mobile-reverse) · `offensive`
+- [netapi](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/netapi) · `safe`
+- [patch-diff-exploit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/patch-diff-exploit) · `offensive`
+- [protocol-reverse](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/protocol-reverse) · `safe`
+- [protocol-reverse-engineering](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/protocol-reverse-engineering) · `safe`
+- [radare2](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/radare2) · `critical`
+- [radio-sdr](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/radio-sdr) · `offensive`
+- [reverse-engineer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/reverse-engineer) · `offensive`
+- [reverse-engineer-anything](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/reverse-engineer-anything) · `critical`
+- [reverse-engineering](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/reverse-engineering) · `critical`
+- [security-automation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/security-automation) · `critical`
+- [supply-chain-attack-response](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/supply-chain-attack-response) · `offensive`
+- [threat-hunting](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/threat-hunting) · `safe`
+- [threat-intelligence](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/threat-intelligence) · `safe`
+- [wireshark-analysis](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/wireshark-analysis) · `critical`

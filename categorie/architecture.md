@@ -1,0 +1,42 @@
+# architecture
+
+[Tutte le categorie](../README.md)
+
+- [architect-review](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/architect-review) · `safe`
+- [architecture](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/architecture) · `safe`
+- [architecture-decision-records](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/architecture-decision-records) · `critical`
+- [architecture-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/architecture-patterns) · `none`
+- [architecture-review](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/architecture-review) · `unknown`
+- [aria](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/agent-squad/aria) · `safe`
+- [backend-architect](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/backend-architect) · `safe`
+- [brooks-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/brooks-audit) · `safe`
+- [c4-architecture-c4-architecture](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/c4-architecture-c4-architecture) · `critical`
+- [c4-code](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/c4-code) · `safe`
+- [c4-component](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/c4-component) · `safe`
+- [c4-container](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/c4-container) · `none`
+- [c4-context](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/c4-context) · `none`
+- [codebase-design](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/codebase-design) · `safe`
+- [cqrs-implementation](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/cqrs-implementation) · `critical`
+- [ddd-context-mapping](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ddd-context-mapping) · `safe`
+- [ddd-strategic-design](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ddd-strategic-design) · `safe`
+- [ddd-tactical-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ddd-tactical-patterns) · `safe`
+- [dependency-analysis](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/dependency-analysis) · `unknown`
+- [domain-driven-design](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/domain-driven-design) · `safe`
+- [domain-modeling](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/domain-modeling) · `safe`
+- [event-sourcing-architect](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/event-sourcing-architect) · `critical`
+- [improve-codebase-architecture](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/improve-codebase-architecture) · `safe`
+- [microservices-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/microservices-patterns) · `safe`
+- [monopoly](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/monopoly) · `critical`
+- [ontoly-software-graph](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ontoly-software-graph) · `critical`
+- [patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/monopoly/patterns) · `safe`
+- [projection-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/projection-patterns) · `critical`
+- [read-all-adrs](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/read-all-adrs) · `safe`
+- [remotion-saas](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/remotion-saas) · `safe`
+- [saas-multi-tenant](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/saas-multi-tenant) · `critical`
+- [saga-orchestration](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/saga-orchestration) · `critical`
+- [scale-benchmarks](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/monopoly/scale-benchmarks) · `safe`
+- [senior-architect](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/senior-architect) · `critical`
+- [software-architecture](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/software-architecture) · `critical`
+- [tech-matrix](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/monopoly/tech-matrix) · `safe`
+- [understand-project-yylo](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/understand-project-yylo) · `safe`
+- [workflow-orchestration-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/workflow-orchestration-patterns) · `none`

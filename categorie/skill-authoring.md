@@ -1,0 +1,44 @@
+# skill-authoring
+
+[Tutte le categorie](../README.md)
+
+- [10-andruia-skill-smith](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/10-andruia-skill-smith) · `safe`
+- [aas-compose-stack](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/aas-compose-stack) · `safe`
+- [aas-discover](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/aas-discover) · `safe`
+- [aas-review-stack](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/aas-review-stack) · `safe`
+- [antigravity-skill-orchestrator](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/antigravity-skill-orchestrator) · `safe`
+- [antigravity-workflows](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/antigravity-workflows) · `none`
+- [ask-matt](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ask-matt) · `safe`
+- [cc-skill-continuous-learning](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/cc-skill-continuous-learning) · `none`
+- [distribute-skill-to-all-agents](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/distribute-skill-to-all-agents) · `critical`
+- [effective-agent-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/effective-agent-skills) · `safe`
+- [evolution](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/evolution) · `critical`
+- [hunt-dispatch](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/hunt-dispatch) · `offensive`
+- [iskillz](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/iskillz) · `critical`
+- [manage-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/manage-skills) · `critical`
+- [project-skill-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/project-skill-audit) · `safe`
+- [push-skill-to-github](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/push-skill-to-github) · `critical`
+- [selector](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/selector) · `safe`
+- [setup-matt-pocock-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/setup-matt-pocock-skills) · `safe`
+- [skill-check](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-check) · `safe`
+- [skill-creator](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-creator) · `critical`
+- [skill-creator-ms](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-creator-ms) · `critical`
+- [skill-developer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-developer) · `critical`
+- [skill-improver](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-improver) · `critical`
+- [skill-installer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-installer) · `critical`
+- [skill-issue](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-issue) · `safe`
+- [skill-optimizer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-optimizer) · `safe`
+- [skill-porter](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-porter) · `critical`
+- [skill-router](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-router) · `safe`
+- [skill-seekers](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-seekers) · `safe`
+- [skill-sentinel](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-sentinel) · `critical`
+- [skill-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-skill) · `safe`
+- [skill-suggester](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-suggester) · `safe`
+- [skill-writer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/skill-writer) · `critical`
+- [ui-skills-root](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ui-skills-root) · `critical`
+- [update-swiftui-apis](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/update-swiftui-apis) · `critical`
+- [using-agent-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/using-agent-skills) · `safe`
+- [using-superpowers](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/using-superpowers) · `critical`
+- [writing-great-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/writing-great-skills) · `safe`
+- [writing-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/writing-skills) · `critical`
+- [yao-meta-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/yao-meta-skill) · `critical`

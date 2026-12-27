@@ -1,0 +1,43 @@
+# mobile
+
+[Tutte le categorie](../README.md)
+
+- [add-app-clip](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/add-app-clip) · `critical`
+- [android-apk-split-signing-consistency-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-apk-split-signing-consistency-audit) · `safe`
+- [android-app-link-association-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-app-link-association-audit) · `safe`
+- [android-cli](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-cli) · `critical`
+- [android-dev](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-dev) · `safe`
+- [android-jetpack-compose-expert](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-jetpack-compose-expert) · `safe`
+- [android-split-install-coverage-audit](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/android-split-install-coverage-audit) · `safe`
+- [building-native-ui](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/building-native-ui) · `critical`
+- [earllm-build](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/earllm-build) · `critical`
+- [eas-app-stores](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/eas-app-stores) · `critical`
+- [eas-simulator](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/eas-simulator) · `critical`
+- [eas-update-insights](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/eas-update-insights) · `critical`
+- [expo-brownfield](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-brownfield) · `critical`
+- [expo-deployment](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-deployment) · `critical`
+- [expo-dev-client](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-dev-client) · `critical`
+- [expo-examples](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-examples) · `critical`
+- [expo-module](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-module) · `critical`
+- [expo-tailwind-setup](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-tailwind-setup) · `critical`
+- [expo-ui](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-ui) · `critical`
+- [expo-ui-jetpack-compose](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-ui-jetpack-compose) · `critical`
+- [expo-ui-swift-ui](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/expo-ui-swift-ui) · `critical`
+- [flutter-expert](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/flutter-expert) · `safe`
+- [ios-appstore-preflight](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ios-appstore-preflight) · `safe`
+- [ios-build-and-test](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ios-build-and-test) · `critical`
+- [ios-developer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/ios-developer) · `critical`
+- [mobile-developer](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/mobile-developer) · `critical`
+- [mobilebox-cloud-phones](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/mobilebox-cloud-phones) · `critical`
+- [react-native-architecture](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/react-native-architecture) · `safe`
+- [react-native-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/react-native-skills) · `safe`
+- [swiftui-expert-skill](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/swiftui-expert-skill) · `critical`
+- [swiftui-liquid-glass](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/swiftui-liquid-glass) · `safe`
+- [swiftui-ui-patterns](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/swiftui-ui-patterns) · `safe`
+- [trtc-call](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/trtc-call) · `critical`
+- [trtc-chat-android](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/trtc-chat-android) · `critical`
+- [trtc-chat-ios](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/trtc-chat-ios) · `critical`
+- [trtc-chat-ohos](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/trtc-chat-ohos) · `critical`
+- [trtc-push](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/trtc-push) · `critical`
+- [upgrading-expo](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/upgrading-expo) · `critical`
+- [use-dom](https://github.com/sickn33/antigravity-awesome-skills/tree/c7653760d6f391bbca379131ddd414360d3a27c9/skills/use-dom) · `critical`
