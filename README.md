@@ -4,7 +4,7 @@ Catalogo di **4.077 competenze per agenti AI** in **82 categorie**. Scegli un ar
 
 Le etichette di rischio provengono dalla fonte. Anche per le voci indicate come `safe`, verifica codice, permessi e licenza prima dell’uso.
 
-A cura di [Fabio Tinelli](https://fabiotinelli.it/) · Fonte [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills/tree/c166e6857f5fe5aede20444af69cb23b80a004f2) · [Licenza della raccolta](LICENZA-FONTE)
+A cura di [Fabio Tinelli](https://fabiotinelli.it/) · Fonte [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills/tree/a01463c8bbe23bf7a91ae901ae70a11ca6c1a268) · [Licenza della raccolta](LICENZA-FONTE)
 
 ## Esplora per categoria
 
